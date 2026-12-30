@@ -17,17 +17,17 @@
 
 ---
 
-## 🐍 我的贡献，每天都在被一条蛇吃掉
+## 💙 我的贡献，每天都在被一条蛇吃掉
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KhalilJar/KhalilJar/output/snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/KhalilJar/KhalilJar/output/snake-light.svg">
-    <img src="https://raw.githubusercontent.com/KhalilJar/KhalilJar/output/snake-light.svg" alt="KhalilJar 的 GitHub 贡献贪吃蛇：小蛇沿着贡献格吃掉每一天的提交" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KhalilJar/KhalilJar/output/snake-dark.svg?v=rem-blue-20261230">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/KhalilJar/KhalilJar/output/snake-light.svg?v=rem-blue-20261230">
+    <img src="https://raw.githubusercontent.com/KhalilJar/KhalilJar/output/snake-light.svg?v=rem-blue-20261230" alt="KhalilJar 的 GitHub 贡献贪吃蛇：小蛇沿着贡献格吃掉每一天的提交" width="100%">
   </picture>
 </p>
 
-<p align="center"><sub>每一格都是一次提交。这条蛇由 GitHub Actions 每天自动放出来跑一圈，亮 / 暗主题自动切换。</sub></p>
+<p align="center"><sub>每一格都是一次提交。这条蛇由 GitHub Actions 每天自动放出来跑一圈，亮 / 暗主题自动切换，颜色是蕾姆的天蓝。</sub></p>
 
 ## 📊 数字里的 KhalilJar
 
