@@ -1,0 +1,43 @@
+name: Refresh profile stats
+
+on:
+  schedule:
+    # Every day at 02:41 UTC.
+    - cron: "41 2 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/scripts/update_stats.py"
+      - ".github/workflows/stats.yml"
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Refresh stats SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python .github/scripts/update_stats.py
+
+      - name: Commit updated stats if changed
+        run: |
+          if git diff --quiet -- assets/stats.svg assets/stats-mobile.svg; then
+            echo "Stats are already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/stats.svg assets/stats-mobile.svg
+          git commit -m "chore(stats): refresh GitHub numbers [skip ci]"
+          git push

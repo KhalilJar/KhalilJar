@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="1206" viewBox="0 0 760 1206" role="img" aria-label="KhalilJar 精选作品"><title>KhalilJar 精选作品</title><g transform="translate(0,0)">
+  <defs>
+    <linearGradient id="m-termstree-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0C1A31"/><stop offset="1" stop-color="#081324"/></linearGradient>
+    <radialGradient id="m-termstree-halo" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#5EEAD4" stop-opacity=".24"/><stop offset="1" stop-color="#5EEAD4" stop-opacity="0"/></radialGradient>
+    <linearGradient id="m-termstree-icon" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5EEAD4" stop-opacity=".95"/><stop offset="1" stop-color="#5EEAD4" stop-opacity=".48"/></linearGradient>
+    <clipPath id="m-termstree-clip"><rect width="760" height="186" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#m-termstree-clip)">
+    <rect width="760" height="186" fill="url(#m-termstree-bg)"/>
+    <circle cx="740" cy="0" r="180" fill="url(#m-termstree-halo)"/>
+    <rect x="32" y="42" width="58" height="58" rx="15" fill="url(#m-termstree-icon)"/>
+    <g transform="translate(46,56) scale(1.33)" fill="none" stroke="#FFFFFF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 18.6V12.4"/><path d="M12 12.4C12 8.4 6.6 9.4 5.4 7.6"/><path d="M12 12.4C12 8.4 17.4 9.4 18.6 7.6"/><circle cx="12" cy="19.2" r="2.4" fill="#fff" stroke="none"/><circle cx="5.4" cy="6.6" r="2.4" fill="#fff" stroke="none"/><circle cx="18.6" cy="6.6" r="2.4" fill="#fff" stroke="none"/><circle cx="12" cy="5.2" r="2.4" fill="#fff" stroke="none"/><path d="M12 12.4V7.6"/></g>
+    <text x="730" y="57" text-anchor="end" font-family="'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="15" letter-spacing="2" fill="#6F8EB5">01 / 06</text>
+    <text x="112" y="83" font-family="'Segoe UI', 'PingFang SC', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="40" font-weight="700" fill="#F2F8FF">dsh-TermsTree</text>
+    <text x="112" y="125" font-family="'Segoe UI', 'PingFang SC', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="23.5" fill="#C6D9F0">把 AI 回复里看不懂的新名词，收成你的知识树。</text>
+    <text x="112" y="156" font-family="'Segoe UI', 'PingFang SC', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="23" fill="#8FA9C8">术语是键，你自己的理解是值。</text>
+  </g>
+  <rect x="0.75" y="0.75" width="758.5" height="184.5" rx="23.25" fill="none" stroke="#5EEAD4" stroke-opacity=".28" stroke-width="1.5"/>
+</g><g transform="translate(0,204)">
+  <defs>
+    <linearGradient id="m-cadgb-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0C1A31"/><stop offset="1" stop-color="#081324"/></linearGradient>
+    <radialGradient id="m-cadgb-halo" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#F6C177" stop-opacity=".24"/><stop offset="1" stop-color="#F6C177" stop-opacity="0"/></radialGradient>
+    <linearGradient id="m-cadgb-icon" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6C177" stop-opacity=".95"/><stop offset="1" stop-color="#F6C177" stop-opacity=".48"/></linearGradient>
+    <clipPath id="m-cadgb-clip"><rect width="760" height="186" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#m-cadgb-clip)">
+    <rect width="760" height="186" fill="url(#m-cadgb-bg)"/>
+    <circle cx="740" cy="0" r="180" fill="url(#m-cadgb-halo)"/>
+    <rect x="32" y="42" width="58" height="58" rx="15" fill="url(#m-cadgb-icon)"/>
+    <g transform="translate(46,56) scale(1.33)" fill="none" stroke="#FFFFFF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5.2 2.8H15L19 6.8V21.2H5.2Z"/><path d="M15 2.8V6.8H19"/><path d="M8 15.6H16"/><path d="M8 15.6L9.8 13.8M8 15.6L9.8 17.4M16 15.6L14.2 13.8M16 15.6L14.2 17.4"/><path d="M8 10.2H12"/></g>
+    <text x="730" y="57" text-anchor="end" font-family="'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="15" letter-spacing="2" fill="#6F8EB5">02 / 06</text>
+    <text x="112" y="83" font-family="'Segoe UI', 'PingFang SC', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="40" font-weight="700" fill="#F2F8FF">cadgb</text>
+    <text x="112" y="125" font-family="'Segoe UI', 'PingFang SC', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="23.5" fill="#C6D9F0">中文工程制图样板库：图框、标题栏、真标注、国标符号。</text>
+    <text x="112" y="156" font-family="'Segoe UI', 'PingFang SC', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="23" fill="#8FA9C8">把规范写进代码，交图前还能自动挑错。</text>
+  </g>
+  <rect x="0.75" y="0.75" width="758.5" height="184.5" rx="23.25" fill="none" stroke="#F6C177" stroke-opacity=".28" stroke-width="1.5"/>
+</g><g transform="translate(0,408)">
+  <defs>
+    <linearGradient id="m-remu-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0C1A31"/><stop offset="1" stop-color="#081324"/></linearGradient>
+    <radialGradient id="m-remu-halo" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#7CB7FF" stop-opacity=".24"/><stop offset="1" stop-color="#7CB7FF" stop-opacity="0"/></radialGradient>
+    <linearGradient id="m-remu-icon" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7CB7FF" stop-opacity=".95"/><stop offset="1" stop-color="#7CB7FF" stop-opacity=".48"/></linearGradient>
+    <clipPath id="m-remu-clip"><rect width="760" height="186" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#m-remu-clip)">
+    <rect width="760" height="186" fill="url(#m-remu-bg)"/>
+    <circle cx="740" cy="0" r="180" fill="url(#m-remu-halo)"/>
+    <rect x="32" y="42" width="58" height="58" rx="15" fill="url(#m-remu-icon)"/>
+    <g transform="translate(46,56) scale(1.33)" fill="none" stroke="#FFFFFF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2.6" y="5.4" width="8" height="6.2" rx="1.8"/><rect x="13.4" y="5.4" width="8" height="6.2" rx="1.8"/><rect x="2.6" y="14" width="18.8" height="5.6" rx="1.8"/><path d="M6 8.5H12M17 8.5H18.2M6.5 16.8H17.5"/></g>
+    <text x="730" y="57" text-anchor="end" font-family="'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="15" letter-spacing="2" fill="#6F8EB5">03 / 06</text>
+    <text x="112" y="83" font-family="'Segoe UI', 'PingFang SC', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="40" font-weight="700" fill="#F2F8FF">Remu Desktop Shortcuts</text>
+    <text x="112" y="125" font-family="'Segoe UI', 'PingFang SC', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="23.5" fill="#C6D9F0">给 DSH 装上 Alt+Tab 式的会话轮切板。</text>
+    <text x="112" y="156" font-family="'Segoe UI', 'PingFang SC', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="23" fill="#8FA9C8">按住 Alt 连按，松开即切；Esc 取消。</text>
+  </g>
+  <rect x="0.75" y="0.75" width="758.5" height="184.5" rx="23.25" fill="none" stroke="#7CB7FF" stroke-opacity=".28" stroke-width="1.5"/>
+</g><g transform="translate(0,612)">
+  <defs>
+    <linearGradient id="m-bookkeeping-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0C1A31"/><stop offset="1" stop-color="#081324"/></linearGradient>
+    <radialGradient id="m-bookkeeping-halo" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#B69CFF" stop-opacity=".24"/><stop offset="1" stop-color="#B69CFF" stop-opacity="0"/></radialGradient>
+    <linearGradient id="m-bookkeeping-icon" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#B69CFF" stop-opacity=".95"/><stop offset="1" stop-color="#B69CFF" stop-opacity=".48"/></linearGradient>
+    <clipPath id="m-bookkeeping-clip"><rect width="760" height="186" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#m-bookkeeping-clip)">
+    <rect width="760" height="186" fill="url(#m-bookkeeping-bg)"/>
+    <circle cx="740" cy="0" r="180" fill="url(#m-bookkeeping-halo)"/>
+    <rect x="32" y="42" width="58" height="58" rx="15" fill="url(#m-bookkeeping-icon)"/>
+    <g transform="translate(46,56) scale(1.33)" fill="none" stroke="#FFFFFF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2.6" y="5.6" width="18.8" height="12.8" rx="2.6"/><path d="M2.8 9.8H21.2"/><circle cx="17.2" cy="14.8" r="1.3" fill="#fff" stroke="none"/></g>
+    <text x="730" y="57" text-anchor="end" font-family="'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="15" letter-spacing="2" fill="#6F8EB5">04 / 06</text>
+    <text x="112" y="83" font-family="'Segoe UI', 'PingFang SC', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="40" font-weight="700" fill="#F2F8FF">BookkeepingApp</text>
+    <text x="112" y="125" font-family="'Segoe UI', 'PingFang SC', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="23.5" fill="#C6D9F0">从 Android 到后端的全栈记账应用。</text>
+    <text x="112" y="156" font-family="'Segoe UI', 'PingFang SC', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="23" fill="#8FA9C8">Kotlin + Compose 前端，Spring Boot 3.5 后端。</text>
+  </g>
+  <rect x="0.75" y="0.75" width="758.5" height="184.5" rx="23.25" fill="none" stroke="#B69CFF" stroke-opacity=".28" stroke-width="1.5"/>
+</g><g transform="translate(0,816)">
+  <defs>
+    <linearGradient id="m-devtools-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0C1A31"/><stop offset="1" stop-color="#081324"/></linearGradient>
+    <radialGradient id="m-devtools-halo" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FF9BB3" stop-opacity=".24"/><stop offset="1" stop-color="#FF9BB3" stop-opacity="0"/></radialGradient>
+    <linearGradient id="m-devtools-icon" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF9BB3" stop-opacity=".95"/><stop offset="1" stop-color="#FF9BB3" stop-opacity=".48"/></linearGradient>
+    <clipPath id="m-devtools-clip"><rect width="760" height="186" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#m-devtools-clip)">
+    <rect width="760" height="186" fill="url(#m-devtools-bg)"/>
+    <circle cx="740" cy="0" r="180" fill="url(#m-devtools-halo)"/>
+    <rect x="32" y="42" width="58" height="58" rx="15" fill="url(#m-devtools-icon)"/>
+    <g transform="translate(46,56) scale(1.33)" fill="none" stroke="#FFFFFF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 7.2L11.2 12L5 16.8"/><path d="M13.2 17H19"/></g>
+    <text x="730" y="57" text-anchor="end" font-family="'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="15" letter-spacing="2" fill="#6F8EB5">05 / 06</text>
+    <text x="112" y="83" font-family="'Segoe UI', 'PingFang SC', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="40" font-weight="700" fill="#F2F8FF">kana-desktop-devtools</text>
+    <text x="112" y="125" font-family="'Segoe UI', 'PingFang SC', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="23.5" fill="#C6D9F0">给 DSH Desktop 增强模式补上一个入口：</text>
+    <text x="112" y="156" font-family="'Segoe UI', 'PingFang SC', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="23" fill="#8FA9C8">点一下，直接打开主界面 DevTools。</text>
+  </g>
+  <rect x="0.75" y="0.75" width="758.5" height="184.5" rx="23.25" fill="none" stroke="#FF9BB3" stroke-opacity=".28" stroke-width="1.5"/>
+</g><g transform="translate(0,1020)">
+  <defs>
+    <linearGradient id="m-parakeet-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0C1A31"/><stop offset="1" stop-color="#081324"/></linearGradient>
+    <radialGradient id="m-parakeet-halo" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#C7E96B" stop-opacity=".24"/><stop offset="1" stop-color="#C7E96B" stop-opacity="0"/></radialGradient>
+    <linearGradient id="m-parakeet-icon" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#C7E96B" stop-opacity=".95"/><stop offset="1" stop-color="#C7E96B" stop-opacity=".48"/></linearGradient>
+    <clipPath id="m-parakeet-clip"><rect width="760" height="186" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#m-parakeet-clip)">
+    <rect width="760" height="186" fill="url(#m-parakeet-bg)"/>
+    <circle cx="740" cy="0" r="180" fill="url(#m-parakeet-halo)"/>
+    <rect x="32" y="42" width="58" height="58" rx="15" fill="url(#m-parakeet-icon)"/>
+    <g transform="translate(46,56) scale(1.33)" fill="none" stroke="#FFFFFF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2.8" y="3.8" width="18.4" height="16.4" rx="2.4"/><path d="M2.8 8.6H21.2"/><path d="M9 8.6V20.2"/><path d="M12.4 12.2H18M12.4 15.8H18"/></g>
+    <text x="730" y="57" text-anchor="end" font-family="'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="15" letter-spacing="2" fill="#6F8EB5">06 / 06</text>
+    <text x="112" y="83" font-family="'Segoe UI', 'PingFang SC', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="40" font-weight="700" fill="#F2F8FF">supreme-parakeet</text>
+    <text x="112" y="125" font-family="'Segoe UI', 'PingFang SC', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="23.5" fill="#C6D9F0">客户管理后台的可交互原型：</text>
+    <text x="112" y="156" font-family="'Segoe UI', 'PingFang SC', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="23" fill="#8FA9C8">原生 HTML / CSS / JS，把一条业务链路走通。</text>
+  </g>
+  <rect x="0.75" y="0.75" width="758.5" height="184.5" rx="23.25" fill="none" stroke="#C7E96B" stroke-opacity=".28" stroke-width="1.5"/>
+</g></svg>
